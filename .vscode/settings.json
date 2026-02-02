@@ -1,0 +1,12 @@
+{
+  "java.home": "C:\\jdk8u392-redhat",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-1.8",
+      "path": "C:\\jdk8u392-redhat",
+      "default": true
+    }
+  ],
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "interactive"
+}
